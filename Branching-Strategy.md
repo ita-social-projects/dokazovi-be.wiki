@@ -29,7 +29,7 @@ Working process:
 * **Step 3**
   * Make a pull request to remote **develop** using [dokazovi-be](https://github.com/ita-social-projects/dokazovi-be)
 * **Additional information**
-[Guide about making correct issues/commits and pull requests](https://github.com/ita-social-projects/dokazovi-fe/wiki/Issue-flow)
+  * [Guide about making correct issues/commits and pull requests](https://github.com/ita-social-projects/dokazovi-fe/wiki/Issue-flow)
 
 ***
 
