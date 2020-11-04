@@ -9,6 +9,7 @@ We have the next branches:
 3. **release**
 4. **develop**
 5. **feature**
+
 All **feature** branches create and merge only from/to **develop** branch.
 
 Working process:
