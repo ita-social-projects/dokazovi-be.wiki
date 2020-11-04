@@ -19,13 +19,13 @@ Working process:
   * Clone this repo to your local computer using the next command: `git clone https://github.com/ita-social-projects/dokazovi-be.git`
 * **Step 2**
 
-* Create new **feature** branch from **develop** branch using: `git checkout -b issue_4_feature_name`
+  * Create new **feature** branch from **develop** branch using: `git checkout -b issue_4_feature_name`
 
-* Added new files and make commits to your **feature** branch using: `git add .`, `git commit -m "commit message"`
+  * Added new files and make commits to your **feature** branch using: `git add .`, `git commit -m "commit message"`
 
- * Push your feature branch to remote develop using: `git push issue_4_feature_name`
+  * Push your feature branch to remote develop using: `git push issue_4_feature_name`
 
- * If remote **develop** is ahead of your local branch download new commits using: `git pull`
+  * If remote **develop** is ahead of your local branch download new commits using: `git pull`
 * **Step 3**
 * Make a pull request to remote **develop** using [dokazovi-be](https://github.com/ita-social-projects/dokazovi-be)
 * **Additional information**
