@@ -14,7 +14,7 @@ All **feature** branches create and merge only from/to **develop** branch.
 Working process:
 
 * **Step 1**
- * Clone this repo to your local computer using the next command: `git clone https://github.com/ita-social-projects/dokazovi-be.git`
+*  * Clone this repo to your local computer using the next command: `git clone https://github.com/ita-social-projects/dokazovi-be.git`
 * **Step 2**
 * Create new **feature** branch from **develop** branch using: `git checkout -b issue_4_feature_name`
 * Added new files and make commits to your **feature** branch using: `git add .`, `git commit -m "commit message"`
