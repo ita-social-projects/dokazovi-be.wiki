@@ -27,7 +27,7 @@ Working process:
 
   * If remote **develop** is ahead of your local branch download new commits using: `git pull`
 * **Step 3**
-* Make a pull request to remote **develop** using [dokazovi-be](https://github.com/ita-social-projects/dokazovi-be)
+  * Make a pull request to remote **develop** using [dokazovi-be](https://github.com/ita-social-projects/dokazovi-be)
 * **Additional information**
 [Guide about making correct issues/commits and pull requests](https://github.com/ita-social-projects/dokazovi-fe/wiki/Issue-flow)
 
