@@ -25,7 +25,11 @@ Working process:
   * If remote **develop** is ahead of your local branch download new commits using: `git pull`
 * **Step 3**
 
-  * Make a pull request to remote **develop** using [dokazovi-be](https://github.com/ita-social-projects/dokazovi-be)
+  * Make **a pull request (PR)** to remote **develop** using [dokazovi-be](https://github.com/ita-social-projects/dokazovi-be)
+  * **Importantly**: 
+     * in the case of **PR** to **master/release** branch - use command: `merge`!
+     * in the case of **PR** to **develop/hotfix** branch - use command: `squash and merge`!
+
 * **Additional information**
 
   * [Guide about making correct issues/commits and pull requests](https://github.com/ita-social-projects/dokazovi-fe/wiki/Issue-flow)
