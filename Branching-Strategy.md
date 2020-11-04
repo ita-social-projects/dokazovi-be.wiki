@@ -18,8 +18,8 @@ Working process:
 * **Step 2**
 * Create new **feature** branch from **develop** branch using: `git checkout -b issue_4_feature_name`
 * Added new files and make commits to your **feature** branch using: `git add .`, `git commit -m "commit message"`
-* Checkout to your local **develop** branch git checkout develop, download new commits from remote develop using: `git pull origin develop`
-* Merge your **feature** branch to your local **develop** branch using: `git checkout develop`, `git merge feature-branch-name` (note: fix merge conflicts if necessary)
+* * Push your feature branch to remote develop using: `git push issue_4_feature_name`
+* * If remote **develop** is ahead of your local branch download new commits using: `git pull`
 * **Step 3**
 * Make a pull request to remote **develop** using [dokazovi-be](https://github.com/ita-social-projects/dokazovi-be)
 * **Additional information**
