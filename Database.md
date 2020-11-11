@@ -1,5 +1,5 @@
  # Database Diagram
-![Database diagram](https://user-images.githubusercontent.com/12609876/98105481-bd08c000-1ea0-11eb-919c-ee3016d667ac.png)
+![Database diagram](https://user-images.githubusercontent.com/45338450/98834597-0f6d5200-2448-11eb-99a3-1dc1c4ce5bc4.png)
 
 ***
 
