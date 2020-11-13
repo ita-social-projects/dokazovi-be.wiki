@@ -1,5 +1,5 @@
  # Database Diagram
-![Database diagram](https://user-images.githubusercontent.com/45338450/98834597-0f6d5200-2448-11eb-99a3-1dc1c4ce5bc4.png)
+![Database diagram](https://i.ibb.co/TLVFm0r/Screenshot-2020-11-13-at-11-53-31.png)
 
 ***
 
@@ -16,7 +16,9 @@
 
 **institutions** - medical institutions of doctors(**users**), e.g. hospital, clinic or university.
 
-**regions** - the **institutions** location.
+**cities** - the **institutions** location.
+
+**regions** - areas where **cities** are located
 
 **posts** - publications with all provided information posted by doctors.
 
@@ -34,8 +36,6 @@ These tables reflect many-to-many relationship between tables. E.g, **roles_user
 **users_institutions** - stores the institutions where users are working, user can have several institutions, but one of them should be primary.
 
 **user_directions** - stores doctor's specialization(s).
-
-**user_sources** - stores users asset(s), e.g profile avatar.
 
 **post_sources** - stores posts assets such as images or video URL.
 
