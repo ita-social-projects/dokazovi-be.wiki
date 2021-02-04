@@ -1,5 +1,5 @@
  # Database Diagram
-![Database diagram](https://i.ibb.co/TLVFm0r/Screenshot-2020-11-13-at-11-53-31.png)
+![Database diagram](https://i.imgur.com/Oa8x7GC.png)
 
 ***
 
@@ -8,7 +8,7 @@
 ### Entities tables
 **users** - system users
 
-**roles** - users roles, actual roles list: superadmin, admin, doctor, trusted_doctor
+**roles** - users roles.
 
 **directions** - medical branches such as Cardiology, Neurology, Pediatrics, etc. Used by both tables **users** and **posts**.
 
@@ -25,23 +25,6 @@
 **post_types** - types of the publications(**posts**) - article, video, etc.
 
 **tags** - keywords for **posts**
-
-***
-### Intermediate tables
-
-These tables reflect many-to-many relationship between tables. E.g, **roles_users** reflects **roles** and **users** tables relationship.
-
-**roles_users** - stores user's role(s)
-
-**users_institutions** - stores the institutions where users are working, user can have several institutions, but one of them should be primary.
-
-**user_directions** - stores doctor's specialization(s).
-
-**post_sources** - stores posts assets such as images or video URL.
-
-**post_tags** - stores posts tags.
-
-**post_directions** - stores posts specialization(s).
 
 ***
  # Installation local DB with pgAdmin4
