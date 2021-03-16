@@ -1,5 +1,5 @@
  # Database Diagram
-![Database diagram](https://i.imgur.com/Oa8x7GC.png)
+![Database diagram](https://i.imgur.com/P8NBCq2.jpg)
 
 ***
 
